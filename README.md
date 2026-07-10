@@ -273,6 +273,7 @@ When learning CS, there are some useful sites you must know to get always inform
 - [Typeracer](https://play.typeracer.com/): Increase your typing speed while racing against others.
 - [Typerush](https://www.typerush.com/): Increase typing speed while racing.
 - [IT-Tools](https://it-tools.tech/): Collection of handy online tools for developers.
+- [Toolio](https://toolio.pongvn.com) : 195 free browser tools — JSON/Base64/regex and other developer utilities, plus PDF, image and unit converters. Most run client-side with no upload, no signup.
 
 
 <div align="right">
